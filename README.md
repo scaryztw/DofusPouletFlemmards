@@ -408,11 +408,25 @@ jamais celles de Dofus, c'est que Dofus n'envoie rien (étapes 2 à 5).
 ## 🔄 Mises à jour
 
 Au lancement, DPF regarde s'il existe une version plus récente sur GitHub. Si oui, une fenêtre te le
-dit, avec les notes de version et un bouton **« Ouvrir GitHub »**. Tu peux aussi vérifier à la main :
-**Paramètres → Version installée → Vérifier**.
+dit, avec les notes de version. Tu peux aussi vérifier à la main : **Paramètres → Version installée →
+Vérifier**.
 
-Pour mettre à jour : télécharge le nouveau zip et remplace ton `DPF.exe` par le nouveau (DPF fermé).
-Garde ton `dpf_config.json` à côté : tous tes réglages sont repris.
+**Mise à jour en un clic** : clique **« Mettre à jour maintenant »** (ou **« Mettre à jour vers … »**
+dans les Paramètres). DPF :
+1. télécharge la nouvelle version depuis GitHub ;
+2. **vérifie son empreinte SHA-256** avec le fichier `shasums.txt` de la release : si elle ne
+   correspond pas (fichier corrompu ou modifié), **rien n'est installé** ;
+3. remplace `DPF.exe` et les fichiers livrés avec, **sans jamais toucher à tes réglages**
+   (`dpf_config.json`, sauvegardé en plus dans `dpf_config.avant-maj.json`), ni à tes images
+   d'avatars (`dpf_avatars`, `dpf_portraits`) ;
+4. redémarre tout seul sur la nouvelle version.
+
+Le téléchargement peut être annulé à tout moment ; en cas d'échec, ta version actuelle reste
+intacte.
+
+**À la main** (si tu préfères) : bouton **« Ouvrir GitHub »**, télécharge le nouveau zip et remplace
+ton `DPF.exe` par le nouveau (DPF fermé). Garde ton `dpf_config.json` à côté : tous tes réglages sont
+repris.
 
 ---
 
