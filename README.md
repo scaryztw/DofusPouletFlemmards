@@ -24,7 +24,7 @@
 ## 🎬 DPF en 1 min 41
 
 <p align="center">
-  <a href="https://youtu.be/7R1QiYl2ne0"><img src="docs/images/video.png" alt="Voir la vidéo de présentation de DPF" width="900"></a><br>
+  <a href="https://youtu.be/h7F7KSku9n8"><img src="docs/images/video.png" alt="Voir la vidéo de présentation de DPF" width="900"></a><br>
   <sub>Clique l'image pour lancer la vidéo sur YouTube.</sub>
 </p>
 
