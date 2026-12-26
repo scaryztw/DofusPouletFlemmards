@@ -21,10 +21,10 @@
   <a href="https://github.com/scaryztw/DofusPouletFlemmards/releases/latest">⬇️ Télécharger DPF</a>
 </h3>
 
-## 🎬 DPF en 1 min 41
+## 🎬 DPF en 1 min 50
 
 <p align="center">
-  <a href="https://youtu.be/7R1QiYl2ne0"><img src="docs/images/video.png" alt="Voir la vidéo de présentation de DPF" width="900"></a><br>
+  <a href="https://youtu.be/h7F7KSku9n8"><img src="docs/images/video.png" alt="Voir la vidéo de présentation de DPF" width="900"></a><br>
   <sub>Clique l'image pour lancer la vidéo sur YouTube.</sub>
 </p>
 
@@ -62,7 +62,7 @@
 | 🖱️ **Auto Click** | Un clic, et toute la team fait pareil : se déplacer, parler au PNJ, entrer en donjon |
 | 👥 **Invitations et échanges** | Toute la team invitée d'une touche, échanges entre tes persos acceptés tout seuls |
 | 🎬 **Macros, messages, vente au PNJ** | Chaque corvée a sa page |
-| 🗺️ **Carte interactive** | Où pousse chaque ressource, les zaaps, tes trajets, tes persos |
+| 🗺️ **Carte interactive** | Où pousse chaque ressource, les zaaps, tes persos |
 | 💰 **Craft et HDV** | Crafter ou acheter ? DPF compare les prix et te répond |
 | ⏱️ **Chronomètre** | Chaque salle du donjon comparée à ton record |
 | 🎨 **8 thèmes** | Dont un aux couleurs du jeu : le logo, l'icône et l'overlay suivent |
@@ -199,7 +199,6 @@ Un petit panneau posé au-dessus de Dofus, et jamais au-dessus de tes autres app
 
 - **Ressources** : choisis un métier, coche ce que tu cherches, la carte te montre où ça pousse.
 - **Lieux** : zaaps, zaapis, banques, ateliers, donjons…
-- **Trajets** : trace ta tournée, laisse DPF t'en proposer une, ou enregistre-la en jouant.
 - **Tes persos** sont affichés là où ils sont, et la carte peut se **détacher** à côté du jeu.
 
 ---
@@ -320,8 +319,8 @@ Le lien VirusTotal montre l'analyse du même fichier par les antivirus.
 
 | Fichier | SHA-256 | VirusTotal |
 |---|---|---|
-| `DofusPouletFlemmards-v5.3.3.zip` | `0278a69a5b7a5f4b93e6eb0d04bc2a658b97b6897eb0d2a187324a3faf70917f` | [lien](https://www.virustotal.com/gui/file/0278a69a5b7a5f4b93e6eb0d04bc2a658b97b6897eb0d2a187324a3faf70917f) |
-| `DPF.exe` | `427d8a0c6ed3491414512d571e809a19802bf54e44d67244fbb5307764ae6160` | [lien](https://www.virustotal.com/gui/file/427d8a0c6ed3491414512d571e809a19802bf54e44d67244fbb5307764ae6160) |
+| `DofusPouletFlemmards-v5.3.3.zip` | `ff27da22db8eae7601060c0a6307f2fb05ee2d480bebd93e60b37629db2c93b2` | [lien](https://www.virustotal.com/gui/file/ff27da22db8eae7601060c0a6307f2fb05ee2d480bebd93e60b37629db2c93b2) |
+| `DPF.exe` | `78f143583c1006164ddd48947b11c67ba1f3cbab88fcfa91128b4b3c405d9fba` | [lien](https://www.virustotal.com/gui/file/78f143583c1006164ddd48947b11c67ba1f3cbab88fcfa91128b4b3c405d9fba) |
 
 ### v5.3.2
 
